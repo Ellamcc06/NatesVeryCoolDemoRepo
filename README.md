@@ -1,2 +1,2 @@
 # NatesVeryCoolDemoRepo
-This is a repo where the cool repost ideas
+This is a repo where the cool conduct ideas
